@@ -11,7 +11,7 @@ Create professional invoices, add custom items, manage taxes and discounts, coll
 - **Live Preview:** See your invoice update in real-time as you type.
 - **Customizable Details:** Add company logo, custom notes, terms, and payment instructions.
 - **Dynamic Calculations:** Automatically calculates subtotal, discounts, shipping, taxes, and grand total.
-- **Digital Signatures:** Built-in drawing pad to sign your invoices digitally before exporting.
+- **Digital Signatures:** Upload your signature image to stamp your invoices before exporting.
 - **Export Options:** Download directly as a high-quality PDF or print directly from the browser.
 - **No Backend Required:** 100% client-side data processing for maximum privacy.
 
@@ -21,7 +21,7 @@ Create professional invoices, add custom items, manage taxes and discounts, coll
 - **UI & Styling:** [Tailwind CSS](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/)
 - **PDF Generation:** [jsPDF](https://github.com/parallax/jsPDF) & [html2canvas](https://html2canvas.hertzen.com/)
 - **Icons:** [Lucide React](https://lucide.dev/)
-- **Signature Pad:** [react-signature-canvas](https://github.com/agilgur5/react-signature-canvas)
+
 
 ## 🛠️ Getting Started
 

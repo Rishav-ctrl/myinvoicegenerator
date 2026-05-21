@@ -47,17 +47,18 @@ export function InvoiceDetailsSection({ data, onChange }: Props) {
           <Select id="payment-mode" name="paymentMode" value={data.paymentMode} onChange={handleChange}>
             <option value="Cash">Cash</option>
             <option value="Bank Transfer">Bank Transfer</option>
+            <option value="Online Payment">Online</option>
             <option value="FonePay">FonePay</option>
             <option value="eSewa">eSewa</option>
             <option value="Khalti">Khalti</option>
           </Select>
         </div>
         <div className="flex items-center space-x-2 pt-8">
-          <input 
-            type="checkbox" 
-            id="nepali-date" 
-            name="useNepaliDate" 
-            checked={data.useNepaliDate} 
+          <input
+            type="checkbox"
+            id="nepali-date"
+            name="useNepaliDate"
+            checked={data.useNepaliDate}
             onChange={handleChange}
             className="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary"
           />

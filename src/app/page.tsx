@@ -56,14 +56,14 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-slate-50 py-8">
       <div className="container mx-auto px-4 max-w-7xl">
-        <header className="mb-8">
+        <header className="mb-8 print:hidden">
           <h1 className="text-3xl font-bold text-slate-900">Nepal Invoice Pro</h1>
           <p className="text-slate-500">Create, preview, and download professional invoices</p>
         </header>
 
         <div className="flex flex-col lg:flex-row gap-8">
           {/* Form Section */}
-          <div className="w-full lg:w-1/2 space-y-6">
+          <div className="w-full lg:w-1/2 space-y-6 print:hidden">
             <CompanyInfoSection 
               data={invoiceData.company} 
               onChange={(company) => setInvoiceData({ ...invoiceData, company })} 
@@ -98,9 +98,9 @@ export default function Home() {
           </div>
 
           {/* Preview Section */}
-          <div className="w-full lg:w-1/2">
-            <div className="sticky top-8">
-              <h2 className="text-xl font-bold mb-4 text-slate-800">Live Preview</h2>
+          <div className="w-full lg:w-1/2 print:w-full">
+            <div className="sticky top-8 print:static">
+              <h2 className="text-xl font-bold mb-4 text-slate-800 print:hidden">Live Preview</h2>
               <InvoicePreview data={invoiceData} />
             </div>
           </div>

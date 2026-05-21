@@ -19,7 +19,7 @@ export function TotalsSection({ subtotal, charges, onChange }: Props) {
 
   return (
     <div className="space-y-4 border rounded-lg p-6 bg-muted/30">
-      <div className="flex justify-between items-center text-sm">
+      <div className="flex justify-between items-center text-sm text-black">
         <span>Subtotal</span>
         <span className="font-semibold">NPR {subtotal.toFixed(2)}</span>
       </div>
@@ -39,9 +39,9 @@ export function TotalsSection({ subtotal, charges, onChange }: Props) {
         <Input id="tax" name="tax" type="number" value={charges.tax} onChange={handleChange} />
       </div>
       
-      <div className="border-t pt-4 flex justify-between items-center">
+      <div className="border-t pt-4 flex justify-between items-center text-black">
         <span className="text-lg font-bold">Grand Total</span>
-        <span className="text-xl font-bold text-primary">NPR {grandTotal.toFixed(2)}</span>
+        <span className="text-xl font-bold">NPR {grandTotal.toFixed(2)}</span>
       </div>
     </div>
   );
